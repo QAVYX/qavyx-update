@@ -45,7 +45,7 @@ describe('Clients & Industries API', () => {
       })
     );
     expect(res).toHaveLength(2);
-    expect(res[0].name).toBe('Fintech & Web3');
+    expect(res[0]?.name).toBe('Fintech & Web3');
   });
 
   it('falls back to FALLBACK_INDUSTRIES when backend is unreachable', async () => {
@@ -70,7 +70,7 @@ describe('Clients & Industries API', () => {
       expect.any(Object)
     );
     expect(res).toHaveLength(1);
-    expect(res[0].name).toBe('Stripe Payments');
+    expect(res[0]?.name).toBe('Stripe Payments');
   });
 
   it('fetches single client by slug or id', async () => {

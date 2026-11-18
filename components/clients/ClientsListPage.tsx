@@ -102,14 +102,14 @@ export function ClientsListPage({
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#2ABD00]/40 bg-[#06180a]/80 backdrop-blur-md mb-4 shadow-[0_0_12px_rgba(42,189,0,0.2)]">
           <span className="h-1.5 w-1.5 rounded-full bg-[#2ABD00] animate-pulse" />
           <span className="font-mono text-[11px] font-bold uppercase tracking-[0.25em] text-[#2ABD00]">
-            INDUSTRIES &amp; CLIENT WORK
+            INDUSTRIES WE SERVE
           </span>
         </div>
 
         <h1 className="qx-display text-3xl xs:text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12] mb-4 sm:mb-5">
-          Engineering High-Impact{' '}
+          Industries &amp;{' '}
           <span className="text-[#2ABD00] drop-shadow-[0_0_24px_rgba(42,189,0,0.5)]">
-            Digital Architecture
+            Client Success
           </span>
         </h1>
 

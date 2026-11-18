@@ -44,11 +44,11 @@ export function ClientDetailPageView({ client, relatedClients = [] }: ClientDeta
         {/* Top Navigation Row: Back Link */}
         <div className="relative z-20 max-w-[var(--qx-shell)] w-full mx-auto px-4 sm:px-6 pt-6 sm:pt-8 flex items-center justify-between">
           <Link
-            href="/clients"
+            href="/industries"
             className="group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/20 bg-black/60 backdrop-blur-md text-xs font-mono font-medium text-gray-300 hover:text-white hover:border-[#2ABD00] transition-all"
           >
             <span className="transition-transform group-hover:-translate-x-1">←</span>
-            <span>All Client Stories</span>
+            <span>All Industries</span>
           </Link>
 
           {client.industry?.name && (
