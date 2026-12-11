@@ -1,10 +1,10 @@
 /**
  * Blog, FAQ, and SEO API service for QAVYX.
- * Connects to the backend at https://qavixbackend-production.up.railway.app/api
+ * Connects to the backend at https://qavixbackend-production-e459554f.up.railway.app/api
  */
 
 export const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_URL || 'https://qavixbackend-production.up.railway.app/api';
+  process.env.NEXT_PUBLIC_API_URL || 'https://qavixbackend-production-e459554f.up.railway.app/api';
 
 const DEFAULT_TIMEOUT_MS = 8000;
 

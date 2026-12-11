@@ -1,13 +1,13 @@
 /**
  * API service for Launchpad waitlist/contact form submissions.
- * Endpoint: POST https://qavixbackend-production.up.railway.app/api/launchpad
+ * Endpoint: POST https://qavixbackend-production-e459554f.up.railway.app/api/launchpad
  */
 
 export const LAUNCHPAD_API_URL =
   process.env.NEXT_PUBLIC_LAUNCHPAD_API_URL ||
   (process.env.NEXT_PUBLIC_API_URL
     ? `${process.env.NEXT_PUBLIC_API_URL.replace(/\/+$/, '')}/launchpad`
-    : 'https://qavixbackend-production.up.railway.app/api/launchpad');
+    : 'https://qavixbackend-production-e459554f.up.railway.app/api/launchpad');
 
 export interface LaunchpadFormPayload {
   full_name: string;
