@@ -44,6 +44,11 @@ export interface LegalPage {
   slug: string;
   /** §63's own label for the link, which is also the page's `<h1>`. */
   title: string;
+  /**
+   * Meta description / OG description for the route's `pageMetadata`. Plain
+   * text with no placeholders, so it needs no substitution at render.
+   */
+  description: string;
   /** Shown under the `<h1>`, e.g. "Effective date: 14 December 2026". */
   effectiveDate: string;
   lastUpdated: string;
@@ -58,6 +63,8 @@ const ol = (...items: string[]): LegalBlock => ({ type: 'ol', items });
 const PRIVACY_POLICY: LegalPage = {
   slug: 'privacy-policy',
   title: 'Privacy Policy',
+  description:
+    'How Qavyx collects, uses, shares and protects personal information across its website, services and communication channels.',
   effectiveDate: '14 December 2026',
   lastUpdated: '14 December 2026',
   sections: [
@@ -320,6 +327,8 @@ const PRIVACY_POLICY: LegalPage = {
 const TERMS_OF_SERVICE: LegalPage = {
   slug: 'terms-of-service',
   title: 'Terms of Service',
+  description:
+    'The terms that govern the use of the Qavyx website and the digital marketing, web, SEO, automation and AI services we provide.',
   effectiveDate: '14 December 2026',
   lastUpdated: '14 December 2026',
   sections: [
